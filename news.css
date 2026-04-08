@@ -1,0 +1,139 @@
+/* news.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #111;
+}
+header {
+  background: linear-gradient(90deg, #5b5bd6, #7a6cff);
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+nav a:hover {
+  color: blue;
+}
+.hero {
+  background: url("image1.jpg") center/cover no-repeat;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.hero h1 {
+  position: absolute;
+  background: rgba(120, 120, 255, 0.7);
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  z-index: 2;
+}
+.hero-placeholder {
+  width: 100%;
+  height: 200px;
+  background: #aaa;
+  opacity: 0.5;
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.news-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+.news-card:hover {
+  transform: translateY(-3px);
+}
+.news-img-placeholder {
+  width: 100%;
+  height: 160px;
+  background: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 14px;
+}
+/* если хотите добавить текст внутри заглушки, можно через ::before */
+.news-img-placeholder::before {
+  content: "image";
+  opacity: 0.7;
+}
+.news-card h3 {
+  margin: 15px 15px 5px;
+  font-size: 1.2rem;
+  color: #2E42C7;
+}
+.date {
+  margin: 0 15px 10px;
+  color: #888;
+  font-size: 0.85rem;
+}
+.news-card p:not(.date) {
+  margin: 0 15px 15px;
+  line-height: 1.4;
+}
+.read-more {
+  display: inline-block;
+  margin: 0 15px 20px;
+  text-decoration: none;
+  color: #5b5bd6;
+  font-weight: bold;
+}
+.read-more:hover {
+  text-decoration: underline;
+}
+footer {
+  background: #ddd;
+  padding: 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* активный пункт меню */
+.nav-active {
+  color: #0000ff !important;
+  font-weight: bold;
+  border-bottom: 2px solid blue;
+}
+/* кнопка "В корзину" */
+.add-to-cart {
+  background: #6c63ff;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 8px;
+  transition: 0.2s;
+}
+.add-to-cart:hover {
+  background: #4a42c4;
+  transform: scale(0.97);
+}
+/* счётчик корзины */
+#cartCount {
+  font-weight: bold;
+  background: #ff9900;
+  padding: 0px 5px;
+  border-radius: 20px;
+  color: #000;
+}

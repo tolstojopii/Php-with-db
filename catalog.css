@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #111;
+}
+header {
+  background: linear-gradient(90deg, #5b5bd6, #7a6cff);
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover{
+  color: blue;
+}
+.hero {
+  background: url("image1.jpg") center/cover no-repeat;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero p{
+position: absolute;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 40px;
+  color: white;
+  top: 20%
+}
+
+.hero h1 {
+  position: absolute;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 10px;
+  top: 11%
+}
+
+.box{
+    width: 100%;
+    height: 300px;
+    background-color: gray;
+}
+.card-box{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card img {
+  width: 200px;
+  height: 200px;
+}
+
+.card{
+  border: 1px solid pink;
+  color: #2E42C7;
+  text-align: center;
+}
+
+.facts{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+
+.same-facts{
+  color: #2E42C7;
+  text-align: center;
+}
+
+/* активный пункт меню */
+.nav-active {
+  color: #0000ff !important;
+  font-weight: bold;
+  border-bottom: 2px solid blue;
+}
+/* кнопка "В корзину" */
+.add-to-cart {
+  background: #6c63ff;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 8px;
+  transition: 0.2s;
+}
+.add-to-cart:hover {
+  background: #4a42c4;
+  transform: scale(0.97);
+}
+/* счётчик корзины */
+#cartCount {
+  font-weight: bold;
+  background: #ff9900;
+  padding: 0px 5px;
+  border-radius: 20px;
+  color: #000;
+}
